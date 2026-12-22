@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.0.615"
+  version: "1.0.658"
 
 package:
   name: dbt-protos
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/dbt-protos/dbt_protos-${{ version }}.tar.gz
-  sha256: 05ee5544ffbc4d105728bdcf78b4d75c9881d66eda36c26a786a1d2f53d49694
+  sha256: 4a0faf1b873b76fc91f2b629e55fc83a8430007a57515b1159f3ffeb599bcc27
 
 build:
   number: 0
